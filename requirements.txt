@@ -1,0 +1,16 @@
+# Install PyTorch first, matching your CUDA version, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+torch>=2.3
+transformers>=4.56
+accelerate>=0.34
+huggingface_hub>=0.24
+speechbrain>=1.0          # only for "speak in a voice derived from the input"
+sentencepiece             # SpeechT5 tokenizer
+numpy
+scipy
+soundfile
+pandas
+xlrd>=2.0                 # reads UA-Speech's speaker_wordlist.xls
+matplotlib
+streamlit>=1.46
+pytest

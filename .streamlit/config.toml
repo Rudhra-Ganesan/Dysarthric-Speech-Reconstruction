@@ -1,0 +1,13 @@
+[server]
+# The file watcher crawls every imported library (speechbrain's optional
+# modules then fill the log with ImportError tracebacks). The app code does
+# not change while it runs, so watching is not needed.
+fileWatcherType = "none"
+runOnSave = false
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
